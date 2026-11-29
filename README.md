@@ -61,7 +61,7 @@ Sistem juga menggunakan event queue dan state machine untuk memisahkan input, lo
 Berdasarkan dokumentasi pengujian project, sembilan skenario pengujian fungsional pada board dinyatakan berhasil: startup dan heartbeat, pengaturan waktu, pengaturan alarm, alarm berbunyi, penghentian alarm, fitur LIGHT, dan timeout mode pengaturan. Simulasi logika pada PC juga melaporkan sembilan skenario lulus dan scheduler overrun 0.
 
 ## Video Demonstrasi
-Tambahkan tautan video YouTube Unlisted di sini: `[Link Video YouTube]`
+Tambahkan tautan video YouTube Unlisted di sini: `[youtube.com/watch?si=7Toq7zHc5uuO0wsH&v=TXnpAySi_wo&feature=youtu.be]`
 
 ## Anggota Kelompok
 - Citra Wardani Ardiati (2125640032)
@@ -70,4 +70,4 @@ Tambahkan tautan video YouTube Unlisted di sini: `[Link Video YouTube]`
 - Sesi Sumiani Miscelina Z (2126640018)
 
 ## Mata Kuliah
-Embedded Modelling Using UML
+Sistem Embedded 
